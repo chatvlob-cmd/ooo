@@ -1,6 +1,9 @@
 name: Build SborDesk APK
 
 on:
+  pull_request:
+    branches:
+      - main
   push:
     branches:
       - copilot/build-sbordesk-apk
